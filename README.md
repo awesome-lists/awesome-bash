@@ -119,6 +119,7 @@ In addition to this list, you should read the list [awesome-shell](https://githu
 - [bash2048](https://github.com/mydzor/bash2048) - Bash implementation of 2048 game.
 - [minesweeper](https://github.com/feherke/Bash-script/tree/master/minesweeper) - Bash implementation of minesweeper.
 - [wordle](https://gist.github.com/huytd/6a1a6a7b34a0d0abcac00b47e3d01513) - Wordle in less than 50 lines of Bash.
+- [GameShell](https://github.com/phyver/GameShell) - A game for learning the Unix shell, played as missions in a real Bash session.
 
 ## Website
 
