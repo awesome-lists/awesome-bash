@@ -61,6 +61,7 @@ In addition to this list, you should read the list [awesome-shell](https://githu
 - [sshrc](https://github.com/cdown/sshrc) - Bring your .bashrc, .vimrc, etc. with you when you SSH.
 - [utility-bash-scripts](https://github.com/aviaryan/utility-bash-scripts) - Useful bash scripts to do automatable tasks with a single command.
 - [zoxide](https://github.com/ajeetdsouza/zoxide) - A better way to navigate your filesystem. Written in Rust, cross-shell, and much faster than other autojumpers.
+- [SWISS](https://github.com/Roflostroy/SWISS) - A multi-tool for the terminal: combines file search, hex viewer, and chmod manager in one colorful TUI.
 
 ## Customization
 
@@ -193,3 +194,5 @@ Contributions welcome! Read the [contribution guidelines](contributing.md) first
 [![CC0](http://i.creativecommons.org/p/zero/1.0/88x31.png)](http://creativecommons.org/publicdomain/zero/1.0/)
 
 To the extent possible under law, aloisdg has waived all copyright and related or neighboring rights to this work.
+
+Add SWISS to Command-Line Productivity
