@@ -87,6 +87,7 @@ In addition to this list, you should read the list [awesome-shell](https://githu
 - [bocker](https://github.com/p8952/bocker) - Docker implemented in 100 lines of bash.
 - [git-sh](https://github.com/rtomayko/git-sh) - A customized Bash environment suitable for Git work.
 - [mkdkr](https://github.com/rosineygp/mkdkr) - Make + Docker + Shell = CI Pipeline.
+- [devops-registry-status-mcp](https://github.com/theluckystrike/devops-registry-status-mcp) - Zero-key MCP server for checking live status across GitHub, npm, PyPI, Docker Hub, and cloud registries.
 
 ## Downloading and Serving
 
