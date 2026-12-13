@@ -129,6 +129,7 @@ In addition to this list, you should read the list [awesome-shell](https://githu
 
 *Tools for managing multiple shell configurations.*
 
+- [Basalt](https://github.com/bash-bastion/basalt) - A Bash package manager.
 - [bash-it](https://github.com/Bash-it/bash-it) - A community Bash framework.
 - [basher](https://github.com/basherpm/basher) - A package manager for shell scripts.
 - [bpkg](https://github.com/bpkg/bpkg) - A lightweight bash package manager.
